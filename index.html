@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RecipeJS - Your Functional Cooking Companion</title>
+  <title>RecipeJS - Functional Cooking</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,9 +14,29 @@
   </header>
 
   <main>
+
+    <section class="controls">
+
+      <div class="filter-buttons">
+        <button class="btn active" data-filter="all">Show All</button>
+        <button class="btn" data-filter="easy">Easy</button>
+        <button class="btn" data-filter="medium">Medium</button>
+        <button class="btn" data-filter="hard">Hard</button>
+        <button class="btn" data-filter="quick">Quick (Under 30 min)</button>
+      </div>
+
+      <div class="sort-buttons">
+        <button class="btn active" data-sort="none">Default Order</button>
+        <button class="btn" data-sort="name">Name (A-Z)</button>
+        <button class="btn" data-sort="time">Time (Fastest First)</button>
+      </div>
+
+    </section>
+
     <div id="recipe-container">
-      <!-- Recipe cards will be rendered here by JavaScript -->
+      <!-- Recipe cards rendered here -->
     </div>
+
   </main>
 
   <script src="app.js"></script>
