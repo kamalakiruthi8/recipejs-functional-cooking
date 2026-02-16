@@ -1,9 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RecipeJS - Functional Cooking</title>
+  <title>RecipeJS</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,31 +11,23 @@
     <p>Your Functional Cooking Companion</p>
   </header>
 
-  <main>
-
-    <section class="controls">
-
-      <div class="filter-buttons">
-        <button class="btn active" data-filter="all">Show All</button>
-        <button class="btn" data-filter="easy">Easy</button>
-        <button class="btn" data-filter="medium">Medium</button>
-        <button class="btn" data-filter="hard">Hard</button>
-        <button class="btn" data-filter="quick">Quick (Under 30 min)</button>
-      </div>
-
-      <div class="sort-buttons">
-        <button class="btn active" data-sort="none">Default Order</button>
-        <button class="btn" data-sort="name">Name (A-Z)</button>
-        <button class="btn" data-sort="time">Time (Fastest First)</button>
-      </div>
-
-    </section>
-
-    <div id="recipe-container">
-      <!-- Recipe cards rendered here -->
+  <div class="controls">
+    <div class="filters">
+      <button data-filter="all">Show All</button>
+      <button data-filter="Easy">Easy</button>
+      <button data-filter="Medium">Medium</button>
+      <button data-filter="Hard">Hard</button>
+      <button data-filter="quick">Quick (Under 30 min)</button>
     </div>
 
-  </main>
+    <div class="sort">
+      <button data-sort="default">Default Order</button>
+      <button data-sort="name">Name (A-Z)</button>
+      <button data-sort="time">Time (Fastest First)</button>
+    </div>
+  </div>
+
+  <div id="recipe-container" class="recipe-grid"></div>
 
   <script src="app.js"></script>
 </body>

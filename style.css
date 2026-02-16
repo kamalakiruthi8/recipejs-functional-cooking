@@ -1,125 +1,82 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 body {
   font-family: Arial, sans-serif;
-  background-color: #f5f5f5;
-  color: #333;
-  line-height: 1.6;
+  margin: 0;
+  background: #f4f4f4;
 }
 
 header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(to right, #5f72be, #9b23ea);
   color: white;
   text-align: center;
-  padding: 2rem 1rem;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
 }
 
-header h1 {
-  font-size: 2.5rem;
-  margin-bottom: 0.5rem;
-}
-
-main {
-  max-width: 1200px;
-  margin: 2rem auto;
-  padding: 0 1rem;
-}
-
-/* Controls */
 .controls {
-  margin-bottom: 2rem;
   text-align: center;
+  margin: 20px;
 }
 
-.filter-buttons,
-.sort-buttons {
-  margin-bottom: 1rem;
-}
-
-.btn {
-  padding: 0.5rem 1rem;
-  margin: 0.3rem;
+button {
+  margin: 5px;
+  padding: 6px 12px;
+  border-radius: 20px;
   border: none;
-  border-radius: 20px;
-  background-color: #e0e0e0;
   cursor: pointer;
-  font-size: 0.85rem;
-  transition: all 0.3s ease;
+  background: #ddd;
 }
 
-.btn:hover {
-  background-color: #d4d4d4;
+button:hover {
+  background: #bbb;
 }
 
-.btn.active {
-  background-color: #667eea;
-  color: white;
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
 }
 
-/* Recipe Grid */
-#recipe-container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  justify-content: center;
-}
-
-/* Recipe Card */
-.recipe-card {
+.card {
   background: white;
-  width: 300px;
-  padding: 1.5rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-.recipe-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+.badge {
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  margin-left: 10px;
 }
 
-.recipe-card h3 {
-  margin-bottom: 0.8rem;
+.easy { background: #c8f7c5; }
+.medium { background: #ffeaa7; }
+.hard { background: #fab1a0; }
+
+.hidden {
+  display: none;
 }
 
-.recipe-meta {
-  display: flex;
-  gap: 1rem;
-  margin-bottom: 0.8rem;
-  font-size: 0.9rem;
+.card-buttons {
+  margin-top: 10px;
 }
 
-.recipe-card p {
-  font-size: 0.9rem;
-  color: #555;
+.card-buttons button {
+  background: #6c63ff;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 8px;
 }
 
-/* Difficulty Badges */
-.difficulty {
-  padding: 0.2rem 0.6rem;
-  border-radius: 20px;
-  font-size: 0.75rem;
-  font-weight: bold;
-  text-transform: capitalize;
+.card-buttons button:hover {
+  opacity: 0.9;
 }
 
-.difficulty.easy {
-  background-color: #d4edda;
-  color: #155724;
+.steps, .ingredients {
+  margin-top: 10px;
 }
 
-.difficulty.medium {
-  background-color: #fff3cd;
-  color: #856404;
-}
-
-.difficulty.hard {
-  background-color: #f8d7da;
-  color: #721c24;
+.steps ul, .ingredients ul {
+  margin-left: 20px;
 }
